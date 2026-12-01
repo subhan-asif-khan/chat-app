@@ -2,6 +2,8 @@
 
 A real-time, serverless chat app on AWS, built for the Introduction to Cloud Computing final project (21L-1792, Subhan Asif Khan, FAST-NU Lahore, Fall 2026).
 
+**Live:** https://main.d3ppchngc8n3ga.amplifyapp.com
+
 Signed-in users create and join rooms and see messages appear instantly. Admins can delete any message or room. Everything runs in `ap-southeast-2` on the AWS Free plan.
 
 ## Architecture
